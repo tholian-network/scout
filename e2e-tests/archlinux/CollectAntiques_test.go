@@ -2,7 +2,7 @@ package archlinux
 
 import "testing"
 import "tholian-scout/actions"
-import "tholian-scout-e2e/internal/harness"
+import "e2e/internal/harness"
 
 func TestCollectAntiques(t *testing.T) {
 

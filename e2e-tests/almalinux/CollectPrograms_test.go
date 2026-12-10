@@ -4,7 +4,7 @@ import "testing"
 import "os"
 import "path/filepath"
 import "tholian-scout/actions"
-import "tholian-scout-e2e/internal/harness"
+import "e2e/internal/harness"
 
 func TestCollectPrograms(t *testing.T) {
 

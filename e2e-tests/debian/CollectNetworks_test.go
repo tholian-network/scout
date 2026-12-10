@@ -2,7 +2,7 @@ package debian
 
 import "testing"
 import "tholian-scout/actions"
-import "tholian-scout-e2e/internal/harness"
+import "e2e/internal/harness"
 
 func TestCollectNetworks(t *testing.T) {
 

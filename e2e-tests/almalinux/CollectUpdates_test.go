@@ -3,7 +3,7 @@ package almalinux
 import "testing"
 import "tholian-core/types"
 import "tholian-scout/actions"
-import "tholian-scout-e2e/internal/harness"
+import "e2e/internal/harness"
 
 func TestCollectUpdates(t *testing.T) {
 

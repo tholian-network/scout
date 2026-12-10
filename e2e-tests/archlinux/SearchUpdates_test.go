@@ -3,7 +3,7 @@ package archlinux
 import "testing"
 import "tholian-core/matchers"
 import "tholian-scout/actions"
-import "tholian-scout-e2e/internal/harness"
+import "e2e/internal/harness"
 
 func TestSearchUpdates(t *testing.T) {
 

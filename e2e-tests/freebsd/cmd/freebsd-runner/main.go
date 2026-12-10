@@ -4,7 +4,7 @@ import "flag"
 import "fmt"
 import "os"
 import "time"
-import "tholian-scout-e2e/freebsd/internal/qemu"
+import "e2e/freebsd/internal/qemu"
 
 func main() {
 
